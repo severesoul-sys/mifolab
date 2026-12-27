@@ -1,0 +1,8 @@
+﻿.yaga-simulator{margin-top:24px}
+.yaga-team-pickers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 16px}
+.yaga-slot{min-width:0;padding:12px;border:1px solid var(--line,#d9e3dd);border-radius:14px;background:rgba(255,255,255,.32)}
+.yaga-slot>label{display:block;font-weight:600}.yaga-slot>label>span{display:block;margin-bottom:6px}
+.yaga-slot-fields{display:flex;align-items:end;gap:8px;margin-top:8px;flex-wrap:wrap}.yaga-slot-fields label{display:grid;gap:4px;font-size:.78rem;color:var(--muted,#66756d)}
+.yaga-slot-fields input{width:64px}.yaga-slot-power{margin-left:auto;font-size:.75rem;color:var(--muted,#66756d);white-space:nowrap}
+.yaga-settings{margin-top:4px}.yaga-settings .check-label{align-self:end}.yaga-actions{align-items:center;flex-wrap:wrap;margin-top:14px}.yaga-result{margin-top:16px}.yaga-result.error{border-color:#c97b6c;color:#7a2c20}.yaga-fight-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.yaga-fight-columns ol{margin:8px 0 0;padding-left:22px}.yaga-bars{margin:14px 0 8px}.yaga-encounters{margin-top:12px}.yaga-encounters ol{margin:8px 0 0;padding-left:24px}.yaga-encounters li{display:flex;justify-content:space-between;gap:12px;padding:4px 0}.yaga-encounters small{color:var(--muted,#66756d);white-space:nowrap}
+@media (max-width:760px){.yaga-team-pickers{grid-template-columns:1fr}.yaga-fight-columns{grid-template-columns:1fr;gap:8px}.yaga-slot{padding:10px}.yaga-slot-power{margin-left:0}.yaga-actions .button{flex:1 1 100%}}

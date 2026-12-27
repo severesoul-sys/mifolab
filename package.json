@@ -1,9 +1,11 @@
 {
   "name": "mifolab",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "private": true,
   "description": "Android and web battle simulator for Mifozov spirits",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node web/server.mjs",
     "open": "node tools/launch.cjs",

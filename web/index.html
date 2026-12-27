@@ -10,10 +10,12 @@
   <link rel="stylesheet" href="icons.css">
   <link rel="stylesheet" href="upgrade.css">
   <link rel="stylesheet" href="squads.css">
+  <link rel="stylesheet" href="yaga.css">
   <script defer src="catalog.js"></script>
   <script defer src="chronicle-data.js"></script>
   <script defer src="spirit-search.js"></script>
   <script defer src="core.js"></script>
+  <script defer src="yaga-core.js"></script>
   <script defer src="upgrade-data.js"></script>
   <script defer src="upgrade-core.js"></script>
   <script defer src="rankings.js"></script>
@@ -22,6 +24,7 @@
   <script defer src="raid-data.js"></script>
   <script defer src="raid-core.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="yaga-ui.js"></script>
   <script defer src="collection-ui.js"></script>
   <script defer src="raid-ui.js"></script>
   <script defer src="upgrade-ui.js"></script>
@@ -56,6 +59,14 @@
       <section id="live-arena" class="card live-arena" hidden><div class="section-head"><h2>Бой с рунами</h2><span id="live-clock" class="pill">0:00</span></div><p class="small-note">Вы — сторона A. Обычные удары идут автоматически, руны атаки и защиты рисуете вы. Следующий дух выходит по порядку.</p><div id="live-fighters" class="live-fighters"></div><div id="live-message" role="status"></div></section>
       <section id="battle-result" class="card result-card" hidden aria-live="polite"></section>
       <section id="series-result" class="card result-card" hidden aria-live="polite"></section>
+      <section id="yaga-simulator" class="card yaga-simulator" aria-label="Симулятор боя с Бабой-ягой">
+        <div class="section-head"><div><div class="eyebrow">ОЦЕНОЧНАЯ СИМУЛЯЦИЯ</div><h2>Бой с Бабой-ягой</h2></div><span class="pill">3 на 3</span></div>
+        <p class="small-note">Выберите трёх своих духов. Для каждого боя приложение создаёт случайную команду Яги из активных видов и считает исход по модели арены.</p>
+        <div id="yaga-team-pickers" class="yaga-team-pickers"></div>
+        <div class="form-grid yaga-settings"><label>Уровень команды Яги<input id="yaga-level" type="number" min="1" max="40" value="40"></label><label>IV команды Яги<input id="yaga-iv" type="number" min="0" max="15" value="15"></label><label>Количество боёв<select id="yaga-count"><option value="25">25</option><option value="50">50</option><option value="100" selected>100</option><option value="250">250</option><option value="500">500</option></select></label><label>Код расчёта<input id="yaga-seed" value="yaga-lab" maxlength="80"></label><label class="check-label"><input type="checkbox" id="yaga-duplicates"> Разрешать повторы видов у Яги</label></div>
+        <div class="run-bar yaga-actions"><button class="button quiet" id="yaga-copy-arena">Взять первые 3 из команды A</button><button class="button secondary" id="yaga-one">Один случайный бой</button><button class="button primary" id="yaga-series">Симулировать серию</button></div>
+        <div id="yaga-result" class="result-card yaga-result" hidden aria-live="polite"></div>
+      </section>
     </section>
     <section id="page-raids" class="page" aria-label="Рейды на боссов"></section>
     <section id="page-upgrade" class="page" aria-label="Планировщик усиления духов"></section>

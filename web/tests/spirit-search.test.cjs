@@ -8,7 +8,7 @@ test('chronicle numbers follow the current game list, including exclusions',{ski
   vm.runInContext(source.slice(from,to)+';',context,{timeout:1000});
   const expected=JSON.parse(vm.runInContext('JSON.stringify(Pe.map((sp,index)=>({speciesId:sp.id,name:sp.name,number:index+1})))',context));
   for(const old of expected)assert.deepEqual(data.entries.find(row=>row.speciesId===old.speciesId),{...old,number:old.number+(old.number>=80?1:0)});
-  assert.equal(expected.length,90);assert.equal(data.entries.length,141);assert.equal(S.label('rarog'),'№006');assert.equal(S.label('indrik'),'№007');assert.equal(S.label('gorynych'),'№031');assert.equal(S.label('kot_chernobog'),'№091');
+  assert.equal(expected.length,90);assert.equal(data.entries.length,142);assert.equal(S.label('rarog'),'№006');assert.equal(S.label('indrik'),'№007');assert.equal(S.label('gorynych'),'№031');assert.equal(S.label('kot_chernobog'),'№091');
   assert.equal(S.number('mora'),null);assert.equal(S.label('izbushka'),'');
 });
 test('search accepts exact chronicle numbers, leading zeros and number signs',()=>{

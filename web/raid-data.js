@@ -165,9 +165,9 @@
     "bozhya_korovka"
   ],
   "catalog": {
-    "version": "0.67",
-    "source": "https://mifozov.com/assets/index-CRYMzDSH.js",
-    "sha256": "8826ff489112a0da9d33584177fd6b4306f313606c579e6a41aa74a14a4fd21c",
+    "version": "0.76",
+    "source": "https://mifozov.com/assets/index-C-vVwtX3.js",
+    "sha256": "7B041B66820E2EE418AE420097E6D42FC05D65D013AD4D9DED61D78E2ED843DD",
     "species": [
       {
         "id": "ogonyok",
@@ -2469,6 +2469,22 @@
           "stoikost": 140,
           "pryt": 175,
           "duh": 235
+        }
+      },
+      {
+        "id": "vyuzhny_zmey",
+        "name": "Вьюжный Змей",
+        "rarity": "legendary",
+        "elements": [
+          "veter",
+          "nav"
+        ],
+        "base": {
+          "zhivitsa": 225,
+          "sila": 225,
+          "stoikost": 165,
+          "pryt": 235,
+          "duh": 190
         }
       }
     ],
